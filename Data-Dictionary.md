@@ -1,5 +1,11 @@
-## Division Data Dictionary
-### DID
+# Relevant Table Information
+
+The project has six tables: Division, Leader, School, SmallGroup, Student, and TeenMom.
+
+In order for data to be properly filled out, information for divisions and small groups must be entered first before the remaining four tables, as these have foreign keys which Leader, School, Student, and TeenMom all rely on to function properly.
+
+# Division Data Dictionary
+## DID
 
 **Internal Name**  
 DID
@@ -21,7 +27,7 @@ Primary Key
 
 ***
 
-### DName
+## DName
 
 **Internal Name**  
 DName
@@ -40,3 +46,24 @@ Names for each division of Young Life.
 
 **Key**  
 N/A
+
+# Leader Data Dictionary
+## LID
+
+**Internal Name**  
+LID
+
+**External Name**  
+Leader ID
+
+**Type of Data**  
+int
+
+**Description**  
+Unique identifier for leaders.
+
+**Size, Decimal Places**  
+(4,0)
+
+**Key**  
+Primary Key
